@@ -1,7 +1,7 @@
 {
   "name": "gcworld/code_sniffer_contrib",
   "description": "Custom PHP Code Sniff",
-  "type": "library",
+  "type": "phpcodesniffer-standard",
   "keywords": [
     "phpcs",
     "standards"
